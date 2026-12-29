@@ -1,0 +1,58 @@
+name: Report a problem or correction
+description: A skill gave a wrong, unclear, or unsafe result, or a statement in it is incorrect.
+title: "[Correction] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve these skills. **Issues are public.** Do not include real company data, personal data, or client names.
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Which skill?
+      options:
+        - mdm-golden-record-rules
+        - data-stewardship-charter
+        - data-quality-rule-generator
+        - data-standardization-rules
+        - business-glossary-builder
+        - sap-data-migration-validator
+        - data-classification-auditor
+        - privacy-retention-policy
+        - data-lineage-documenter
+        - dq-executive-scorecard
+        - README or another file
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Quote the line in the skill, or describe the result you got.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should it say or do instead?
+      description: Link to a public source if you have one.
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt that shows the problem
+      description: Use fictional data only.
+  - type: input
+    id: tool
+    attributes:
+      label: Where did you use it?
+      placeholder: Claude app, Claude Code, or another tool, and the model if you know it
+  - type: checkboxes
+    id: data
+    attributes:
+      label: Data check
+      options:
+        - label: This issue contains no real company data or personal data.
+          required: true

@@ -51,7 +51,9 @@ You also get survivorship rules, an ID crosswalk, and a review queue for the ste
 enterprise-data-governance-skills/
 ├── README.md
 ├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
 ├── LICENSE
+├── .github/            # issue forms and pull request template
 └── skills/
     ├── mdm-golden-record-rules/
     │   └── SKILL.md
@@ -136,11 +138,11 @@ Describe the task in plain language and attach your extract. Claude selects the 
 
 - **Tested:** all 10 skills in Claude Code, using short fictional examples.
 - **Not yet reviewed:** an independent SAP or privacy specialist has not checked the content. Default thresholds and scores are starting points, not industry standards.
-- **Reviewers wanted:** if you work in SAP, MDM, data governance, or privacy, open an issue that names the skill, what is wrong, and what you would change. Do not include real company data.
+- **Reviewers wanted:** if you work in SAP, MDM, data governance, or privacy, [open an issue](https://github.com/Vingsinstitute/enterprise-data-governance-skills/issues/new/choose) that names the skill, what is wrong, and what you would change. Do not include real company data.
 
 ## Contributing
 
-New skills and improvements are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+New skills and improvements are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## License
 

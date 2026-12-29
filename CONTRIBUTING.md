@@ -92,18 +92,7 @@ The full format is defined in the [Agent Skills specification](https://agentskil
 
 ## Pull Request checklist
 
-Copy this into your Pull Request description:
-
-```markdown
-- [ ] Folder name matches the `name` field
-- [ ] All six sections are present, in the template order
-- [ ] `agentskills validate` passes
-- [ ] Trigger tested: 3 prompts activate the skill, 2 do not
-- [ ] Output tested with clean, messy, and incomplete inputs
-- [ ] Example data is fictional
-- [ ] No copyrighted or confidential material is included
-- [ ] README.md table and folder tree are updated
-```
+The checklist appears automatically when you open a Pull Request. You can read it in advance in the [Pull Request template](.github/PULL_REQUEST_TEMPLATE.md).
 
 Include one test prompt and a shortened sample of the output so reviewers can see the skill working.
 
@@ -116,3 +105,5 @@ Include one test prompt and a shortened sample of the output so reviewers can se
 ## Review
 
 Maintainers review for accuracy, practical value, clear triggers, and safety. Expect questions about edge cases. By contributing, you agree that your work is released under the repository's MIT License.
+
+Everyone who takes part follows the [Code of Conduct](CODE_OF_CONDUCT.md).

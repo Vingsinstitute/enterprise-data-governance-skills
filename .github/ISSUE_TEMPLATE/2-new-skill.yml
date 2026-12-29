@@ -1,0 +1,37 @@
+name: Suggest a new skill
+description: Propose a recurring data governance, MDM, data quality, or ERP data problem to solve.
+title: "[New skill] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would it solve?
+      description: Describe the problem and how often it comes up. Use fictional examples only, because issues are public.
+    validations:
+      required: true
+  - type: input
+    id: audience
+    attributes:
+      label: Who has this problem?
+      placeholder: For example, a data steward for supplier records
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What should the skill produce?
+      placeholder: For example, a rule set, register, matrix, or checklist
+    validations:
+      required: true
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Does an existing skill cover part of this?
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I can write a first draft.
+        - label: I can review a draft.
