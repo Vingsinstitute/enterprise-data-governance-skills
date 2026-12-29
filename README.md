@@ -93,7 +93,15 @@ Claude's menus change from time to time. If yours look different, follow [Use sk
 
 ### Option B: Claude Code
 
-Install for all your projects (this overwrites any installed skill with the same name):
+**Quick install** into your current project (needs [Node.js](https://nodejs.org)):
+
+```bash
+npx skills add Vingsinstitute/enterprise-data-governance-skills --skill '*' --agent claude-code
+```
+
+This uses the open-source [skills CLI](https://github.com/vercel-labs/skills), which sends anonymous usage data. Set `DISABLE_TELEMETRY=1` to turn that off.
+
+**Or install with Git** for all your projects (this overwrites any installed skill with the same name):
 
 ```bash
 git clone https://github.com/Vingsinstitute/enterprise-data-governance-skills.git
